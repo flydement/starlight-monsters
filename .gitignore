@@ -1,0 +1,4 @@
+dist/
+.svgcheck/
+node_modules/
+.DS_Store

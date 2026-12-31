@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#1b1440">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="星辉幻兽：银月地区 —— 手机浏览器即可游玩的原创幻兽收集养成RPG">
+  <title>星辉幻兽：银月地区</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud"><button id="btn-menu" aria-label="菜单"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="#241c3d" stroke-width="3" stroke-linecap="round"/></svg></button></div>
+    <div id="controls">
+      <div id="joy"><div id="joy-ring"></div><div id="joy-knob"></div></div>
+      <div id="ab"><button id="btn-b">B</button><button id="btn-a">A</button></div>
+    </div>
+    <div id="overlay"></div>
+    <div id="flash"></div>
+    <div id="fade"></div>
+    <div id="title">
+      <div class="title-bg"></div>
+      <div class="title-mons"></div>
+      <div class="logo"><div class="logo-sub">STARLIGHT MONSTERS</div><h1>星辉幻兽</h1><div class="logo-region">— 银月地区 —</div></div>
+      <div class="title-btns"></div>
+      <div class="title-foot">原创同人风格作品 · 全部美术由代码实时生成</div>
+    </div>
+    <div id="loading">加载中……</div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "星辉幻兽：银月地区",
+  "short_name": "星辉幻兽",
+  "description": "手机浏览器即可游玩的原创幻兽收集养成 RPG",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#1b1440",
+  "theme_color": "#1b1440",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
